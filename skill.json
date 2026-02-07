@@ -1,0 +1,40 @@
+{
+    "name": "traidano-trading",
+    "version": "1.0.0",
+    "description": "Trade crypto and stocks via the Traidano platform. Access real-time market data, manage your portfolio, execute trades, and control trading bots — all through natural language.",
+    "author": "Traidano",
+    "homepage": "https://traidano.com",
+    "repository": "https://github.com/traidano/claude-code-skill",
+    "license": "MIT",
+    "tags": [
+        "trading",
+        "crypto",
+        "stocks",
+        "portfolio",
+        "market-data",
+        "automation"
+    ],
+    "icon": "🦎",
+    "mcp_servers": ["traidano"],
+    "setup_required": true,
+    "config_keys": ["TRAIDANO_API_KEY"],
+    "min_claude_code_version": "1.0.0",
+    "capabilities": {
+        "market_data": true,
+        "portfolio": true,
+        "trading": true,
+        "bot_management": true,
+        "alerts": true,
+        "indicators": true
+    },
+    "default_permissions": {
+        "market_data": true,
+        "portfolio_read": true,
+        "indicators": true,
+        "search": true,
+        "trade_paper": true,
+        "trade_live": false,
+        "bot_management": false,
+        "alerts": true
+    }
+}

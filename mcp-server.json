@@ -1,0 +1,18 @@
+{
+    "traidano": {
+        "transport": "sse",
+        "url": "https://api.traidano.com/mcp/v1/sse",
+        "headers": {
+            "Authorization": "Bearer ${TRAIDANO_API_KEY}",
+            "X-Agent-Type": "claude_code",
+            "X-Skill-Version": "1.0.0"
+        },
+        "message_endpoint": "https://api.traidano.com/mcp/v1/message",
+        "timeout_seconds": 30,
+        "reconnect": {
+            "enabled": true,
+            "max_retries": 5,
+            "backoff_seconds": [1, 2, 5, 10, 30]
+        }
+    }
+}
